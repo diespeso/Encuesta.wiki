@@ -18,6 +18,6 @@ Esta pantalla se repetirá, cambiando de forma secuencia la pregunta mostrada ha
 ![](https://github.com/diespeso/Encuesta/blob/main/imagenes/wiki/mock_encuesta.png)
 
 ## Agradecimiento
-En esta pantalla se muestra un agradecimiento por haber contestado la encuesta. Luego de un lapso de tiempo esta pantalla transiciona a la pantalla de 
+En esta pantalla se muestra un agradecimiento por haber contestado la encuesta. Luego de un lapso de tiempo esta pantalla transiciona a la pantalla de [Seleccionar encuesta](https://github.com/diespeso/Encuesta/wiki/Mockups-de-las-pantallas#seleccionar-encuesta)
 
 ![](https://github.com/diespeso/Encuesta/blob/main/imagenes/wiki/mock_gracias.png)
