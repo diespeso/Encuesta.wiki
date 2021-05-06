@@ -1,1 +1,1 @@
-Wiki del proyecto Encuesta
+Gestor a utilizar: MySQL workbench + XAMP
