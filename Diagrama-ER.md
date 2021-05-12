@@ -1,0 +1,1 @@
+![](https://github.com/diespeso/Encuesta/blob/main/imagenes/DiagramaV1.png)
